@@ -9,6 +9,79 @@
         "setCacheKey": true
       },
       "models": {
+        "gpt-6.2-sol": {
+          "name": "GPT-6.2 Sol",
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true,
+          "modalities": {
+            "input": ["text", "image", "pdf"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 2.0,
+            "output": 10.0,
+            "cache_read": 0.1,
+            "tiers": [
+              {
+                "input": 4.0,
+                "output": 15.0,
+                "cache_read": 0.2,
+                "tier": { "type": "context", "size": 272000 }
+              }
+            ]
+          },
+          "limit": {
+            "context": 500000,
+            "output": 128000
+          }
+        },
+        "gpt-6.2-astra": {
+          "name": "GPT-6.2 Astra",
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true,
+          "modalities": {
+            "input": ["text", "image", "pdf"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4
+          },
+          "limit": {
+            "context": 272000,
+            "output": 128000
+          }
+        },
+        "gpt-6.1-terra": {
+          "name": "GPT-6.1 Terra",
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true,
+          "modalities": {
+            "input": ["text", "image", "pdf"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 1.0,
+            "output": 5.0,
+            "cache_read": 0.05,
+            "tiers": [
+              {
+                "input": 2.0,
+                "output": 7.5,
+                "cache_read": 0.1,
+                "tier": { "type": "context", "size": 272000 }
+              }
+            ]
+          },
+          "limit": {
+            "context": 500000,
+            "output": 128000
+          }
+        },
         "gpt-6-astra": {
           "name": "GPT-6 Astra",
           "attachment": true,
@@ -40,10 +113,18 @@
           "cost": {
             "input": 2.0,
             "output": 10.0,
-            "cache_read": 0.1
+            "cache_read": 0.1,
+            "tiers": [
+              {
+                "input": 4.0,
+                "output": 15.0,
+                "cache_read": 0.2,
+                "tier": { "type": "context", "size": 272000 }
+              }
+            ]
           },
           "limit": {
-            "context": 272000,
+            "context": 500000,
             "output": 128000
           }
         },
