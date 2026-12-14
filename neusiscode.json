@@ -48,10 +48,18 @@
           "cost": {
             "input": 8.0,
             "output": 40.0,
-            "cache_read": 0.4
+            "cache_read": 0.4,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "tier": { "type": "context", "size": 272000 }
+              }
+            ]
           },
           "limit": {
-            "context": 272000,
+            "context": 500000,
             "output": 128000
           }
         },
@@ -94,10 +102,18 @@
           "cost": {
             "input": 10.0,
             "output": 50.0,
-            "cache_read": 1.0
+            "cache_read": 1.0,
+            "tiers": [
+              {
+                "input": 20.0,
+                "output": 75.0,
+                "cache_read": 2.0,
+                "tier": { "type": "context", "size": 272000 }
+              }
+            ]
           },
           "limit": {
-            "context": 272000,
+            "context": 500000,
             "output": 128000
           }
         },
